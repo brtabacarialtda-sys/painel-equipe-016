@@ -672,7 +672,7 @@ export default function App() {
           <div style={styles.logoWrap}>
             <div style={styles.logoBadge}>016</div>
             <div>
-              <div style={styles.logoTitle}>EQUIPE 016</div>
+              <div style={styles.logoTitle}>TROPA DO NOBRUXO</div>
               <div style={styles.logoSub}>painel premium</div>
             </div>
           </div>
@@ -705,7 +705,7 @@ export default function App() {
         <header style={styles.topbar}>
           <div>
             <div style={styles.topbarEyebrow}>controle financeiro</div>
-            <h1 style={styles.topbarTitle}>Painel Equipe 016</h1>
+            <h1 style={styles.topbarTitle}>PAINEL TROPA DO NOBRUXO</h1>
           </div>
           <div style={styles.topbarChip}>Edição Ouro Escuro</div>
         </header>

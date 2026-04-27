@@ -83,7 +83,7 @@ export default function App() {
         <div style={styles.centerWrap}>
           <div style={styles.loadingCard}>
             <div style={styles.logoBox}>016</div>
-            <h1 style={styles.loadingTitle}>EQUIPE 016</h1>
+            <h1 style={styles.loadingTitle}>TROPA DO NOBRUXO</h1>
             <p style={styles.loadingText}>Carregando sessão...</p>
           </div>
         </div>
@@ -98,7 +98,7 @@ export default function App() {
               <div style={styles.brandRow}>
                 <div style={styles.brandBadge}>016</div>
                 <div>
-                  <div style={styles.brandTitle}>EQUIPE 016</div>
+                  <div style={styles.brandTitle}>TROPA DO NOBRUXO</div>
                   <div style={styles.brandSub}>painel premium</div>
                 </div>
               </div>
@@ -161,7 +161,7 @@ export default function App() {
           <div style={styles.topAuthLeft}>
             <div style={styles.topAuthBadge}>016</div>
             <div>
-              <div style={styles.topAuthTitle}>EQUIPE 016</div>
+              <div style={styles.topAuthTitle}>TROPA DO NOBRUXO</div>
               <div style={styles.topAuthSub}>{usuario.email}</div>
             </div>
           </div>
